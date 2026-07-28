@@ -1,0 +1,12 @@
+# supabase/config.toml
+[project]
+id = "gevinvwypvauvhbmbgvl"
+
+[auth]
+# Disable email confirmation for development
+# In production, set this to true and configure SMTP
+enable_confirmations = false
+
+[auth.email]
+# Allow signup without email confirmation
+allow_confirmations = false

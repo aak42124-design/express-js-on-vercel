@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="128" fill="#0D0D0D"/>
+  <!-- Outer hexagonal gem ring -->
+  <polygon points="171,64 256,43 341,64 384,171 341,277 256,299 171,277 128,171" fill="none"/>
+  <!-- Facets -->
+  <polygon points="171,64 256,43 299,107 214,128" fill="#B8A9E8"/>
+  <polygon points="256,43 363,85 341,171 299,107" fill="#9B87E8"/>
+  <polygon points="363,85 427,171 384,235 341,171" fill="#7C6AD4"/>
+  <polygon points="427,171 448,277 405,340 384,235" fill="#6B5CA8"/>
+  <polygon points="448,277 405,362 299,383 405,340" fill="#5A4D8A"/>
+  <polygon points="405,362 277,426 191,383 299,383" fill="#7C6AD4"/>
+  <polygon points="277,426 149,383 107,299 191,383" fill="#9B87E8"/>
+  <polygon points="149,383 64,277 85,192 107,299" fill="#B8A9E8"/>
+  <polygon points="64,277 85,192 171,64 149,149" fill="#C4B5F0"/>
+  <!-- Inner cutout -->
+  <polygon points="256,149 341,192 363,277 319,340 191,340 149,277 128,192" fill="#0D0D0D" stroke="#0D0D0D" stroke-width="8"/>
+  <!-- Inner facets -->
+  <polygon points="256,149 299,107 341,192" fill="#9B87E8" opacity="0.6"/>
+  <polygon points="341,192 384,235 363,277" fill="#7C6AD4" opacity="0.5"/>
+  <polygon points="363,277 405,340 319,340" fill="#6B5CA8" opacity="0.4"/>
+  <polygon points="319,340 191,340 149,277" fill="#7C6AD4" opacity="0.5"/>
+  <polygon points="149,277 107,299 128,192" fill="#9B87E8" opacity="0.6"/>
+  <polygon points="128,192 85,192 256,149" fill="#B8A9E8" opacity="0.5"/>
+</svg>
